@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mafia Nights</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;600;700&family=Share+Tech+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <!-- Toast container -->
+    <div id="toast-container"></div>
+
+    <!-- Single app mount point — UIController owns this -->
+    <div id="app"></div>
+
+    <!-- Socket.io (served by server) -->
+    <script src="/socket.io/socket.io.js"></script>
+
+    <!-- App entry (ES Modules) -->
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
